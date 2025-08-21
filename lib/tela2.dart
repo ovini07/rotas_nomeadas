@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+import 'tela3.dart';
 
-class Tela02 extends StatelessWidget {
-  const Tela02({super.key});
+class tela2 extends StatelessWidget {
+  const tela2({super.key});
 
 
   @override
@@ -10,12 +11,12 @@ class Tela02 extends StatelessWidget {
         appBar: AppBar(
           title: const Text ('Segunda tela "Rota tela 02" '),
           centerTitle: true,
-          backgroundColor: Colors.blue,
+          backgroundColor: Colors.red,
         ),
         body: Center(
           child: ElevatedButton(
             onPressed: () {
-              Navigator.pushNamed(context, '/Terceira');
+              Navigator.pushNamed(context, '/terceira');
             },
             child: const Text('Levar para tela 03'),
           ),

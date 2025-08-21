@@ -3,6 +3,7 @@ import 'tela1.dart';
 import 'tela2.dart';
 import 'tela3.dart';
 
+
 void main() {
   runApp(const MyApp());
 }
@@ -11,13 +12,13 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Rotas nomeadas',
       initialRoute: '/',
-      routes: { '/': (context) => Tela1(),
-        '/segunda':(context) => const Tela2(),
-        '/terceira': (context) => const Tela3(),
+      routes: { '/': (context) => tela1(),
+        '/segunda':(context) =>  tela2(),
+        '/terceira': (context) => tela3(),
       },
     );
   }
